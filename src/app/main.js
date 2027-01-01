@@ -5,9 +5,8 @@ import PosterGallery from "@/app/posterGallery";
 export default function Main() {
   const seasonalPosters = [
     { src: "/poster/beer.png", alt: "月〜木 全日限定！お一人様、2杯目以降 生ビール半額キャンペーンのポスター", width: 1054, height: 1492 },
-    { src: "/poster/reimen.png", alt: "夏限定・韓国冷麺のポスター", width: 1054, height: 1492 },
-    { src: "/poster/tyuka.png", alt: "夏限定・冷やし中華のポスター", width: 1055, height: 1491 },
-    { src: "/poster/tantanmen.png", alt: "夏限定・冷担担麺のポスター", width: 1086, height: 1448 },
+    { src: "/poster/tosyomen.jpeg", alt: "刀削麺・人気No.1 麻辣刀削麺 950円のポスター", width: 1054, height: 1492 },
+    { src: "/poster/tosyomen_menu.jpeg", alt: "刀削麺5種と追加セット（餃子・唐揚げ・ご飯）のメニューポスター", width: 1086, height: 1448 },
   ];
 
   return (
@@ -64,7 +63,7 @@ export default function Main() {
       {/* ── Promo Band ── */}
       <a href="#seasonal" className="promo-band">
         <span className="promo-band-tag">期間限定</span>
-        <span className="promo-band-text">生ビール2杯目以降 半額！／ 夏限定の冷たい麺 販売中</span>
+        <span className="promo-band-text">生ビール2杯目以降 半額！／ 職人が削る刀削麺 販売中</span>
         <span className="promo-band-more">詳しく見る ▾</span>
       </a>
 
@@ -93,7 +92,7 @@ export default function Main() {
       {/* ── Seasonal ── */}
       <div id="seasonal" style={{ padding: "8px 16px 8px" }}>
         <h2 className="section-title">期間限定</h2>
-        <PosterGallery posters={seasonalPosters} />
+        <PosterGallery posters={seasonalPosters} gridClassName="poster-grid-3" />
       </div>
 
       {/* ── Hours & Phone ── */}

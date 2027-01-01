@@ -124,6 +124,10 @@ footer a:hover {
   max-width: 560px;
 }
 
+.poster-grid-3 {
+  max-width: 830px;
+}
+
 @media (max-width: 600px) {
   .poster-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -132,6 +136,13 @@ footer a:hover {
 
   .poster-grid-2 {
     grid-template-columns: var(--poster-cols, repeat(2, 1fr));
+  }
+
+  /* 3枚のときは1枚目を上段中央に置き、残り2枚を下段に並べる */
+  .poster-grid-3 > :first-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 5px);
   }
 
   .poster-grid .frame-section {
